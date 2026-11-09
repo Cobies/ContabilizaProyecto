@@ -1,0 +1,50 @@
+# Git repos (subdirs that are themselves repos)
+**/.git
+# Keep .gitignore at root level, ignore only nested ones
+!.gitignore
+.gitmodules
+
+# CodeGraph
+.codegraph/
+**/.codegraph/
+
+# AT/L
+.atl/
+**/.atl/
+
+# Flutter
+**/android/
+**/ios/
+**/linux/
+**/windows/
+**/macos/
+**/web/
+**/.dart_tool/
+**/build/
+**/coverage/
+**/*.iml
+**/.flutter-plugins*
+**/pubspec.lock
+
+# Angular/Node
+**/node_modules/
+**/dist/
+**/bun.lock
+**/.angular/
+**/open-api.json
+
+# IDE
+**/.idea/
+**/.vscode/
+**/*.swp
+**/*.swo
+
+# Scratch
+scratch/
+
+# Odd tasks (metadata only)
+odd/tasks/
+
+# OS
+.DS_Store
+Thumbs.db
