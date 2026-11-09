@@ -1,8 +1,8 @@
 # Git repos (subdirs that are themselves repos)
 **/.git
-# Keep .gitignore at root level, ignore only nested ones
-!.gitignore
-.gitmodules
+# Keep .gitmodules for submodule tracking
+!.gitmodules
+.gitignore
 
 # CodeGraph
 .codegraph/
