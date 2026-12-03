@@ -4,6 +4,3 @@
 [submodule "FRONTEND/contabiliza_flutter_appv2"]
 	path = FRONTEND/contabiliza_flutter_appv2
 	url = https://github.com/Cobies/contabiliza_flutter_appv2.git
-[submodule "FRONTEND/ContabilizaFlutter/contabiliza_flutter"]
-	path = FRONTEND/ContabilizaFlutter/contabiliza_flutter
-	url = https://github.com/Cobies/contabiliza_flutter.git
